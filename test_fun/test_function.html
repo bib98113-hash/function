@@ -1,0 +1,83 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+</head>
+<body>
+    <h2 Id="Result"> </h2>
+    <button onclick="Sum()">Sum</button>
+    <h2 Id="Result"> </h2>
+    <button onclick="Sub()">Sub</button>
+    <h2 Id="Result"> </h2>
+    <button onclick="Sii()">Sii</button>
+     <h2 Id="Result"> </h2>
+    <button onclick="Siil()">Siil</button>
+    <h2 Id="Result"> </h2>
+    <button onclick="Sum(10,8)">Sum</button>
+    <h2 Id="Result"> </h2>
+    <button onclick="Show()">Sub</button>
+    <h2 Id="Result"> </h2>
+    <button onclick="Showmulit()">mulit</button>
+    
+
+
+    <script>
+        //Function have 2 type:
+         //1. Non Return function
+          //- NO Param
+          function Sum(){
+            let a=10;
+            let b=5;
+            let sum=a+b;
+            document.getElementById('Result').innerHTML=sum;
+          }
+           function Sub(){
+            let x=100;
+            let y=50;
+            let sub=x+y;
+            document.getElementById('Result').innerHTML=sub;
+           }
+           function Sii(){
+            let A=5;
+            let B=4;
+            let sii=A*B;
+            document.getElementById('Result').innerHTML=sii;
+           }
+            function Siil(){
+            let M=100;
+            let N=4;
+            let siil=M/N;
+            document.getElementById('Result').innerHTML=siil;
+           }
+           
+
+          //- Has Param
+         //2. Return Fuction 
+            //.NO Param
+            function Sum(a,b){
+                document.getElementById('Result').innerHTML=(a,"+",b,"=",(a+b));
+            }
+            function Sub(){
+                let x=30,y=9;
+                return(x-y);
+            }
+            function Show(){
+                document.getElementById('Result').innerHTML=Sub();
+            }
+
+            //.has Param
+            function mulit(x,y){
+                return (x*y);
+
+            }
+            function Showmulit(){
+                document.getElementById('Result').innerHTML=mulit(5,6);
+            }
+
+            
+        
+    </script>
+</body>
+</html>
